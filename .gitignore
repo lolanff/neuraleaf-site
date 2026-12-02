@@ -1,0 +1,12 @@
+﻿# Only these file types can be committed. Everything else is ignored.
+*
+!*/
+!.gitignore
+!CNAME
+!*.html
+!*.css
+!*.js
+!*.svg
+!*.webp
+!*.ico
+!*.txt

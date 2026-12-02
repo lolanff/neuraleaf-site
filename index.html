@@ -3,52 +3,56 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>NeuraLeaf</title>
-  <meta name="description" content="NeuraLeaf is an agri-tech company. Our full site is coming soon.">
-  <style>
-    :root {
-      --paper: #f4faf6;
-      --ink: #444444;
-      --stem: #5d8a3a;
-      --mint: #76e9d6;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      min-height: 100vh;
-      display: grid;
-      place-items: center;
-      padding: 2rem;
-      background: var(--paper);
-      color: var(--ink);
-      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-      line-height: 1.6;
-      text-align: center;
-    }
-    main { max-width: 32rem; }
-    h1 {
-      margin: 0 0 0.5rem;
-      font-size: clamp(2.5rem, 8vw, 4rem);
-      font-weight: 600;
-      color: var(--stem);
-      letter-spacing: -0.02em;
-    }
-    p { margin: 0.5rem 0; font-size: 1.125rem; }
-    .line {
-      width: 4rem;
-      height: 3px;
-      margin: 1.5rem auto;
-      background: var(--mint);
-      border: 0;
-    }
-  </style>
+  <title>NeuraLeaf | Agri-tech for growers</title>
+  <meta name="description" content="Agri-tech for growers, agronomists, and anyone growing year-round.">
+  <link rel="icon" href="logo-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="NeuraLeaf | Agri-tech for growers">
+  <meta property="og:description" content="Agri-tech for growers, agronomists, and anyone growing year-round.">
+  <meta property="og:url" content="https://neuraleaf.ca/">
+  <meta property="og:image" content="https://neuraleaf.ca/social.webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
+  <header class="top">
+    <a href="./"><img src="img/logo-full.webp" width="1000" height="248" alt="NeuraLeaf home"></a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="./" aria-current="page">Home</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
   <main>
-    <h1>NeuraLeaf</h1>
-    <hr class="line">
-    <p>Agri-tech, built for farmers and agronomists.</p>
-    <p>Our full site is coming soon.</p>
+    <section class="intro">
+      <h1>Agri-tech for growers.</h1>
+      <hr class="line">
+    </section>
+
+    <img class="art hero-art" src="img/hero.webp" width="1920" height="720" alt="" fetchpriority="high">
+
+    <section class="block" aria-labelledby="do-heading">
+      <h2 id="do-heading">What we do</h2>
+      <p>We help growers get more from every plant. And we help them do it with less energy.</p>
+    </section>
+
+    <section class="block" aria-labelledby="for-heading">
+      <h2 id="for-heading">Who it's for</h2>
+      <ul class="plain">
+        <li>Growers</li>
+        <li>Agronomists</li>
+        <li>Anyone growing year-round</li>
+      </ul>
+    </section>
   </main>
+
+  <footer>
+    <small>&copy; 2026 NeuraLeaf</small>
+  </footer>
 </body>
 </html>

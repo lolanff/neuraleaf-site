@@ -1,0 +1,47 @@
+:root {
+  --paper: #f4faf6;
+  --ink: #444444;
+  --stem: #5d8a3a;
+  --mint: #76e9d6;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 1.125rem;
+  line-height: 1.6;
+}
+img { display: block; max-width: 100%; height: auto; }
+a { color: var(--ink); }
+
+.top { padding: 2.5rem 1.5rem 0; text-align: center; }
+.top img { width: clamp(16rem, 80vw, 30rem); margin: 0 auto; }
+nav ul { display: flex; justify-content: center; gap: 1.5rem; margin: 1.5rem 0 0; padding: 0; list-style: none; }
+nav a { font-weight: 600; text-decoration: none; padding: 0.25rem 0; border-bottom: 2px solid transparent; }
+nav a:hover, nav a:focus-visible, nav a[aria-current="page"] { border-bottom-color: var(--mint); }
+
+.intro { padding: 2.5rem 1.5rem 2rem; text-align: center; }
+h1 {
+  margin: 0;
+  font-size: clamp(2.25rem, 8vw, 4rem);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: var(--stem);
+}
+.line { width: 4rem; height: 3px; margin: 1.25rem auto 0; background: var(--mint); border: 0; }
+
+.art { width: 100%; object-fit: cover; }
+.hero-art { min-height: 14rem; object-position: 70% bottom; }
+
+section.block { padding: 3rem 1.5rem 0; text-align: center; }
+section.block > * { max-width: 36rem; margin-left: auto; margin-right: auto; }
+h2 { margin: 0 0 1rem; font-size: 1.5rem; font-weight: 600; }
+p { margin: 0 0 1rem; }
+ul.plain { margin: 0 auto; padding: 0; max-width: 28rem; list-style: none; }
+ul.plain li { padding: 0.25rem 0; }
+
+main { padding-bottom: 2rem; }
+footer { padding: 1.5rem; text-align: center; font-size: 0.9rem; }
