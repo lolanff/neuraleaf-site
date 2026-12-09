@@ -24,13 +24,15 @@ nav a:hover, nav a:focus-visible, nav a[aria-current="page"] { border-bottom-col
 
 .intro { padding: 2.5rem 1.5rem 2rem; text-align: center; }
 h1 {
-  margin: 0;
   font-size: clamp(2.25rem, 8vw, 4rem);
   font-weight: 600;
   line-height: 1.15;
   letter-spacing: -0.02em;
   color: var(--stem);
+  max-width: 48rem;
+  margin: 0 auto;
 }
+.sub { max-width: 36rem; margin: 1.25rem auto 0; font-size: 1.25rem; }
 .line { width: 4rem; height: 3px; margin: 1.25rem auto 0; background: var(--mint); border: 0; }
 
 .art { width: 100%; object-fit: cover; }
