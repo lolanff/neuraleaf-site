@@ -1,4 +1,4 @@
-﻿# Only these file types can be committed. Everything else is ignored.
+# Only these file types can be committed. Everything else is ignored.
 *
 !*/
 !.gitignore
@@ -8,5 +8,6 @@
 !*.js
 !*.svg
 !*.webp
+!*.png
 !*.ico
 !*.txt

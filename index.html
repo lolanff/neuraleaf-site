@@ -3,56 +3,75 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>NeuraLeaf | Agri-tech for growers</title>
-  <meta name="description" content="Agri-tech for growers, agronomists, and anyone growing year-round.">
+  <title>NeuraLeaf | Ag-tech for indoor growers</title>
+  <meta name="description" content="NeuraLeaf Inc. is prototyping ag-tech for greenhouses and indoor farms. Looking for pilot partners for summer 2027.">
   <link rel="icon" href="logo-mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
 
   <meta property="og:type" content="website">
-  <meta property="og:title" content="NeuraLeaf | Agri-tech for growers">
-  <meta property="og:description" content="Agri-tech for growers, agronomists, and anyone growing year-round.">
+  <meta property="og:title" content="NeuraLeaf | Pilot partners wanted for summer 2027">
+  <meta property="og:description" content="NeuraLeaf Inc. is prototyping ag-tech for greenhouses and indoor farms. Looking for pilot partners for summer 2027.">
   <meta property="og:url" content="https://neuraleaf.ca/">
-  <meta property="og:image" content="https://neuraleaf.ca/social.webp">
+  <meta property="og:image" content="https://neuraleaf.ca/social.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
-  <header class="top">
-    <a href="./"><img src="img/logo-full.webp" width="1000" height="248" alt="NeuraLeaf home"></a>
+  <header class="bar">
+   <div class="top">
+    <a href="./"><img src="img/logo-main-transparent.webp" width="2512" height="622" alt="NeuraLeaf home"></a>
     <nav aria-label="Main">
       <ul>
         <li><a href="./" aria-current="page">Home</a></li>
         <li><a href="about.html">About</a></li>
       </ul>
     </nav>
+   </div>
   </header>
 
   <main>
     <section class="intro">
-      <h1>Agri-tech for growers.</h1>
-      <hr class="line">
+      <h1>More from every plant, with less energy.</h1>
+      <p class="lede">NeuraLeaf Inc. is building algorithmic tools for greenhouses and indoor farms.</p>
     </section>
 
-    <img class="art hero-art" src="img/hero.webp" width="1920" height="720" alt="" fetchpriority="high">
+    <picture class="hero">
+      <source media="(max-width: 40rem)" srcset="img/hero-night-mobile.webp" width="900" height="560">
+      <img class="art" src="img/hero-night.webp" width="1920" height="720" fetchpriority="high"
+           alt="Illustration: greenhouses on a snowy night, with grow lights brighter in some sections than others.">
+    </picture>
 
-    <section class="block" aria-labelledby="do-heading">
-      <h2 id="do-heading">What we do</h2>
-      <p>We help growers get more from every plant. And we help them do it with less energy.</p>
+    <section class="pilot" aria-labelledby="pilot-heading">
+      <h2 id="pilot-heading">Pilot partners wanted: summer 2027</h2>
+      <p>We're looking for commercial greenhouses and indoor farms to pilot our technology, built to raise yields and cut energy use.</p>
+      <a class="contact" href="mailto:team.neuraleaf@gmail.com?subject=Pilot%20partner%20enquiry">team.neuraleaf@gmail.com</a>
+    </section>
+
+    <section class="block" aria-labelledby="crops-heading">
+      <h2 id="crops-heading">Crops we're building for</h2>
+      <ul class="crops">
+        <li><img src="img/crops/tomatoes.svg" width="200" height="200" alt="">Tomatoes</li>
+        <li><img src="img/crops/cucumbers.svg" width="200" height="200" alt="">Cucumbers</li>
+        <li><img src="img/crops/peppers.svg" width="200" height="200" alt="">Peppers</li>
+        <li><img src="img/crops/flowers.svg" width="200" height="200" alt="">Flowers</li>
+        <li><img src="img/crops/cannabis.svg" width="200" height="200" alt="">Cannabis</li>
+        <li><img src="img/crops/leafy-greens.svg" width="200" height="200" alt="">Leafy greens</li>
+        <li><img src="img/crops/basil.svg" width="200" height="200" alt="">Herbs</li>
+        <li><img src="img/crops/strawberries.svg" width="200" height="200" alt="">Strawberries</li>
+        <li><img src="img/crops/microgreens.svg" width="200" height="200" alt="">Microgreens</li>
+        <li><img src="img/crops/eggplants.svg" width="200" height="200" alt="">Eggplants</li>
+      </ul>
     </section>
 
     <section class="block" aria-labelledby="for-heading">
       <h2 id="for-heading">Who it's for</h2>
-      <ul class="plain">
-        <li>Growers</li>
-        <li>Agronomists</li>
-        <li>Anyone growing year-round</li>
-      </ul>
+      <p>Growers, agronomists, and anyone growing year-round.</p>
     </section>
   </main>
 
   <footer>
-    <small>&copy; 2026 NeuraLeaf</small>
+    <small>&copy; 2026 NeuraLeaf Inc. &middot; <a href="mailto:team.neuraleaf@gmail.com">team.neuraleaf@gmail.com</a></small>
   </footer>
 </body>
 </html>
