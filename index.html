@@ -45,7 +45,7 @@
     <section class="pilot" aria-labelledby="pilot-heading">
       <h2 id="pilot-heading">Pilot partners wanted: summer 2027</h2>
       <p>We're looking for commercial greenhouses and indoor farms to pilot our technology, built to raise yields and cut energy use.</p>
-      <a class="contact" href="mailto:team.neuraleaf@gmail.com?subject=Pilot%20partner%20enquiry">team.neuraleaf@gmail.com</a>
+      <a class="contact" id="contact" data-u="team.neuraleaf" data-d="gmail.com" href="#">Email us</a>
     </section>
 
     <section class="block" aria-labelledby="crops-heading">
@@ -73,5 +73,13 @@
   <footer>
     <small>&copy; 2026 NeuraLeaf Inc.</small>
   </footer>
+  <script>
+    (function () {
+      var a = document.getElementById('contact');
+      var e = a.dataset.u + '@' + a.dataset.d;
+      a.href = 'mailto:' + e + '?subject=Pilot%20partner%20enquiry';
+      a.textContent = e;
+    })();
+  </script>
 </body>
 </html>
